@@ -69,7 +69,7 @@
   }
 
   // gentle stagger inside repeated groups
-  document.querySelectorAll(".principles li, .cards .card").forEach((item, index) => {
+  document.querySelectorAll(".principles li, .gallery .shot").forEach((item, index) => {
     item.style.transitionDelay = `${(index % 4) * 70}ms`;
   });
 
